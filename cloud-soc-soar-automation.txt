@@ -1,0 +1,11 @@
+cloud-soc-soar-automation/
+├── README.md
+├── architecture-diagram.png          <-- Save the diagram image we just generated
+├── dashboard/
+│   └── SOC-Dashboard.html            <-- Your live web dashboard file
+├── workflows/
+│   ├── 1-main-soc-ingestion.json     <-- Your exported n8n Workflow 1
+│   ├── 2-pdf-report-generator.json   <-- Your exported n8n Workflow 2
+│   └── 3-dashboard-api.json          <-- Your exported n8n Workflow 3
+└── wazuh-integration/
+    └── custom-n8n.py                 <-- Save the Python bridge script below
